@@ -1,0 +1,17 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: dev
+namePrefix: dev-
+resources:
+- ../../base
+images:
+- name: nginx
+  newName: 767397770552.dkr.ecr.ap-south-1.amazonaws.com/dev/test-repo
+  newTag: "v1"
+
+replicas:
+- name: nginx-deployment
+  count: 4
+
+patches:
+ - path: ingress-path.yaml

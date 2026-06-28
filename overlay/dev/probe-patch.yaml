@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+spec:
+  template:
+   spec:
+    containers:
+      - name: nginx
+        livenessProbe:
+           initialDelaySeconds: 4
+           periodSeconds: 6
+           failureThreshold: 4
+           success: 3
