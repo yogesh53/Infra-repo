@@ -7,7 +7,7 @@ resources:
 images:
 - name: nginx
   newName: 767397770552.dkr.ecr.ap-south-1.amazonaws.com/dev/test-repo
-  newTag: "4877bb0ce5e8108a9c6f3ba89786ed4521b53791"
+  newTag: "a16ea4766d5ce9aa94dd7733d627acf607aee5dc"
 
 replicas:
 - name: nginx-deployment
