@@ -6,7 +6,7 @@ metadata:
 spec:
   project: hello-world
   source:
-    repoURL: https://github.com/yogesh53/dev-repo.git
+    repoURL: https://github.com/yogesh53/Infra-repo.git
     targetRevision: main
     path: overlay/dev
   destination:
